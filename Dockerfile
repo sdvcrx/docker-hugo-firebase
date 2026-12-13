@@ -1,6 +1,6 @@
 FROM bitnami/minideb AS hugo
 
-ENV HUGO_VERSION=0.172.0
+ENV HUGO_VERSION=0.172.2
 ARG TARGETARCH
 
 ADD https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-${TARGETARCH}.tar.gz /tmp/hugo.tar.gz
@@ -16,7 +16,7 @@ FROM bitnami/minideb AS sass-arm64
 ARG SASS_ARCH=arm64
 
 FROM sass-${TARGETARCH} AS sass
-ARG DART_SASS_VERSION=1.108.2
+ARG DART_SASS_VERSION=1.109.0
 
 ADD https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-${SASS_ARCH}.tar.gz /tmp/dart-sass.tar.gz
 
